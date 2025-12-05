@@ -1,0 +1,18 @@
+{
+    "cash_idr": 1000000,
+    "positions": {
+        "ETH-USD": {
+            "qty": 0,
+            "entry_price": 0
+        },
+        "BTC-USD": {
+            "qty": 0,
+            "entry_price": 0
+        },
+        "SHIB-USD": {
+            "qty": 0,
+            "entry_price": 0
+        }
+    },
+    "history": []
+}
